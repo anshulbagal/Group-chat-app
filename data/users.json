@@ -1,0 +1,5 @@
+[
+  { "id": 1, "username": "Ravi", "isOnline": true, "room": "General" },
+  { "id": 2, "username": "Sara", "isOnline": false, "room": "Tech" },
+  { "id": 3, "username": "Ali", "isOnline": true, "room": "General" }
+]

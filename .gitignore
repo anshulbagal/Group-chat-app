@@ -1,0 +1,7 @@
+node_modules/
+frontend_react/node_modules/
+frontend_vanilla/node_modules/
+.env
+frontend_react/dist/
+.DS_Store
+Thumbs.db
